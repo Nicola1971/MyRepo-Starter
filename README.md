@@ -4,7 +4,7 @@ Template variables and sample templates to start an extras site with [MyRepo](ht
 
 **Install it only once.** Reinstalling restores the original template variables, templates and chunk, and your changes to them are lost. The values saved in the pages are kept.
 
-- Template variables: `ExtrasGithub-URL`, `ExtrasVersion`, `ExtrasReleaseDate`, `ExtrasDownloadLink`, `ExtrasType`, `ExtrasCategory`, `ExtrasFavorite`, `ExtrasFeatured`, `ExtrasHidden`, `Thumbnail`
+- Template variables: `ExtrasGithub-URL`, `ExtrasVersion`, `ExtrasReleaseDate`, `ExtrasDownloadLink`, `ExtrasType`, `ExtrasCategory`, `ExtrasFavorite`, `ExtrasFeatured`, `ExtrasHidden`, `ExtrasDownloads`, `Thumbnail`
 - Templates: `Extra Page` (one page per extra) and `Extras List` (the parent page, needs DocLister)
 - Chunk: `ExtrasCard`
 
