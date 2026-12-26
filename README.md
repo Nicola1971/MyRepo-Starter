@@ -2,6 +2,8 @@
 
 Template variables and sample templates to start an extras site with [MyRepo](https://github.com/Nicola1971/MyRepo).
 
+**more info and instructions:** https://www.tattoocms.it/modx-evolution-templates/myrepo-starter.html
+
 **Install it only once.** Reinstalling restores the original template variables, templates and chunk, and your changes to them are lost. The values saved in the pages are kept.
 
 - Template variables: `ExtrasGithub-URL`, `ExtrasVersion`, `ExtrasReleaseDate`, `ExtrasDownloadLink`, `ExtrasType`, `ExtrasCategory`, `ExtrasFavorite`, `ExtrasFeatured`, `ExtrasHidden`, `ExtrasDownloads`, `Thumbnail`
