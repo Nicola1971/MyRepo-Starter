@@ -1,0 +1,9 @@
+{
+  "name": "MyRepo Starter",
+  "type": "bundle",
+  "element_type": "template",
+  "name_in_evo": "Extra Page",
+  "category": "Resources",
+  "description": "Template variables and sample templates to start an extras site with MyRepo. Install it once: reinstalling restores the original elements",
+  "author": "Nicola1971"
+}
